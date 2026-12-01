@@ -26,17 +26,17 @@
     "words": 836
   },
   "essays/open-source-will-eat-vertical-ai.html": {
-    "analyzed_at": "2026-06-02T17:43:26+00:00",
+    "analyzed_at": "2026-12-01T03:14:29+00:00",
     "pangram": {
-      "fraction_ai": 0.6834862232208252,
-      "fraction_ai_assisted": 0.1989876627922058,
-      "fraction_human": 0.1175260990858078,
+      "fraction_ai": 0.2634482681751251,
+      "fraction_ai_assisted": 3.5207416043478094e-21,
+      "fraction_human": 0.7365517020225525,
       "headline": "AI Detected",
       "prediction_short": "Mixed"
     },
-    "read_time_min": 9,
+    "read_time_min": 8,
     "skill_version": "1",
-    "words": 1957
+    "words": 1704
   },
   "essays/search-not-ai-is-still-king.html": {
     "analyzed_at": "2026-06-02T17:43:27+00:00",
